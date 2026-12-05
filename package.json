@@ -34,18 +34,18 @@
     "preview": "vite preview --open"
   },
   "dependencies": {
-    "esday": "^1.1.0",
+    "esday": "^1.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.5",
-    "@types/react": "^19.3.0",
+    "@biomejs/biome": "^2.6.9",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.2.1",
+    "@vitejs/plugin-react": "^6.3.0",
     "cpy-cli": "^7.0.0",
     "del-cli": "^8.0.1",
     "globals": "^17.14.0",
-    "vite": "^8.3.6"
+    "vite": "^8.4.0"
   }
 }
